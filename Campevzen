@@ -1,1 +1,17 @@
+body {
+  background: transparent !important;
+  overflow: hidden;
+}
 
+.controller.xbox {
+  background-image: url("COLE_AQUI_O_LINK_DA_IMAGEM");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 807px;
+  height: 651px;
+}
+
+/* Esconde partes padrão que podem atrapalhar */
+.controller.xbox.disconnected {
+  display: none;
+}
